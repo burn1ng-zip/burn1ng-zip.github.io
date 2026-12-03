@@ -177,7 +177,10 @@ a{color:inherit}a:hover{opacity:.75}
 <style>
 .skip-link{position:absolute;left:12px;top:-60px;z-index:300;padding:10px 16px;border-radius:999px;background:#111;color:#fff;font-weight:700;text-decoration:none;transition:top .2s}
 .skip-link:focus{top:12px;opacity:1}
-a:focus-visible,button:focus-visible,[role=switch]:focus-visible,[tabindex]:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+a:focus-visible,button:focus-visible,[role=switch]:focus-visible,[tabindex]:focus-visible{outline:3px solid #2340FF;outline-offset:4px}
+a:focus-visible:not([style*="border-radius"]){border-radius:10px}
+a.card:focus-visible{border-radius:26px;outline-offset:8px}
+.is-dark a:focus-visible,.is-dark button:focus-visible,.is-dark [role=switch]:focus-visible,.is-dark [tabindex]:focus-visible{outline-color:#8EA0FF}
 .pd:focus-visible{outline:none}
 .is-dark [style^="color: rgb(35, 64, 255)"],.is-dark [style*="; color: rgb(35, 64, 255)"]{color:#8EA0FF!important}
 @media (max-width:720px){#resume article>span[style*="text-align: right"]{text-align:left!important;flex:1 1 100%!important}}
